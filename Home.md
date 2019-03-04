@@ -1,1 +1,0 @@
-跳槽前梳理的面试题： https://github.com/sunyanhui123/interview/issues/1#issue-398788856
